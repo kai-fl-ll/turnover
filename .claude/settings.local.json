@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:servicecenter-alauda.udesk.cn)",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(git *)",
+      "WebFetch(domain:alaudaio.sharepoint.com)",
+      "Bash(command -v az)",
+      "Bash(az version *)",
+      "Bash(az login *)"
+    ]
+  }
+}
